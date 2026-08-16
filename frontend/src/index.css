@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme {
+  --color-primary: var(--color-purple-600);
+  --color-primary-dark: var(--color-purple-700);
+  --color-bg-light: var(--color-slate-50);
+  --color-text-dark: var(--color-slate-800);
+}
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 font-sans antialiased;
+  }
+}

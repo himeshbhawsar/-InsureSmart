@@ -1,0 +1,11 @@
+Flask
+Flask-CORS
+pymongo
+PyJWT
+python-dotenv
+Werkzeug
+Flask-Mail
+scikit-learn
+pandas
+numpy
+joblib
